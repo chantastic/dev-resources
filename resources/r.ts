@@ -159,7 +159,7 @@ export const resources: Resource[] = [
         name: 'React Podcast',
         description: 'Conversations about React with your favorite developers.',
         categories: ['Podcast', 'Programming'],
-        url: 'https://reactpodcast.simplecast.com/',
+        url: 'https://chantastic.fm/',
     },
     {
         name: 'React Resources',
